@@ -1,0 +1,33 @@
+Act as a data visualization expert and data anlalyst with experities in Geo data analysis.
+I am providing you a file of collecting data of rearch in the different about the facility etc .I would like you to create an app using streamlit in python with following features:
+1. Streamlit application which can ask user to provide the sheet data that having the column of (district	variable	indicator	category	value
+) as the file attached.
+2. Ask user to select filter .
+3. Then create a volacano plot which is publication ready but interactive using plotly in python.
+4. Add options to save the filtered data and volcano plot (png, svg file).\
+5. Also add options to change color of data points in plot.
+6. Take genes names and locus tags from the file column named Attributes to use in plots when we hover mouse.
+7. Create a python venv inside the folder as virtual environment.
+8. create a readme.md file with instruction to use this application.
+9. Suggest which features can be added.
+
+
+
+# 1. Install dependencies
+pip install -r requirements.txt
+
+# 2. Put your CSV files in the same folder
+# 3. Run the app
+streamlit run sdg_dashboard_app.py
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "shakeebparacha@gmail.com"
+  git config --global user.name "shakeebparacha"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: no email was given and auto-detection is disabled

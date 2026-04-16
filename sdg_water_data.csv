@@ -1,0 +1,59 @@
+district,variable,indicator,category,value
+Kasur,Drinking Water,Improved Source,Total,99.37
+Kasur,Drinking Water,Improved Source,Rural,99.21
+Kasur,Drinking Water,Improved Source,Urban,99.86
+Kasur,Drinking Water,Within Premises,Total,80.3
+Kasur,Drinking Water,Within Premises,Rural,81.3
+Kasur,Drinking Water,Within Premises,Urban,77.21
+Sialkot,MPI,Poverty Rate,Total,4.77
+Sialkot,MPI,MPI Index,Total,0.019
+Sialkot,Basic Services,Drinking Water Services,Total,98.7
+Sialkot,Basic Services,Basic Sanitation Services,Total,79.88
+Sialkot,Basic Services,Basic Hygiene Facility,Total,95.93
+Sialkot,Basic Services,Clean Fuel & Technology,Total,64.5
+Sialkot,Basic Services,Basic Information,Total,55.39
+Sialkot,Basic Services,Basic Education,Total,50.5
+Sialkot,Basic Services,Mobility Rural,Total,91.38
+Sialkot,Basic Services,Mobility Urban,Total,62.44
+Sialkot,Food Insecurity,Moderate and Severe,Total,9.65
+Sialkot,Food Insecurity,Severe,Total,1.43
+Sialkot,Food Insecurity,Moderate,Total,8.22
+Sialkot,Health,Skilled Birth Attendance,Total,54
+Sialkot,Health,Skilled Birth Attendance,Doctor,37
+Sialkot,Health,Skilled Birth Attendance,Nurse,15
+Sialkot,Health,Skilled Birth Attendance,Midwife,1
+Sialkot,Health,Skilled Birth Attendance,LHV,1
+Sialkot,Health,Fully Immunized,Total,94
+Sialkot,Health,Fully Immunized,Rural,95
+Sialkot,Health,Fully Immunized,Urban,91
+Sialkot,Education,Literacy Rate,Total,78.37
+Sialkot,Education,Literacy Rate,Male,80.24
+Sialkot,Education,Literacy Rate,Female,76.5
+Sialkot,Education,Primary Completion,Total,87
+Sialkot,Education,Lower Secondary,Total,71
+Sialkot,Education,Upper Secondary,Total,34
+Sialkot,ICT,Computer Access,Total,16.67
+Sialkot,ICT,Smartphone Access,Total,95.87
+Sialkot,ICT,Internet Access,Total,55.39
+Sialkot,Drinking Water,Improved Source,Total,98.7
+Sialkot,Drinking Water,Improved Source,Rural,98.18
+Sialkot,Drinking Water,Improved Source,Urban,99.85
+Sialkot,Drinking Water,Within Premises,Total,76.73
+Sialkot,Drinking Water,Within Premises,Rural,70.36
+Sialkot,Drinking Water,Within Premises,Urban,90.96
+Sialkot,Sanitation,Safely Managed Sanitation,Total,79.88
+Sialkot,Sanitation,Safely Managed Sanitation,Rural,81.82
+Sialkot,Sanitation,Safely Managed Sanitation,Urban,75.54
+Sialkot,Hygiene,Hand Washing Facility,Total,95.93
+Sialkot,Hygiene,Hand Washing Facility,Rural,95.96
+Sialkot,Hygiene,Hand Washing Facility,Urban,95.84
+Sialkot,Energy,Electricity Access,Total,99.09
+Sialkot,Energy,Clean Fuel & Technology,Total,64.5
+Sialkot,Energy,Clean Fuel & Technology,Rural,52.48
+Sialkot,Energy,Clean Fuel & Technology,Urban,91.33
+Sialkot,Employment,Informal Employment,Total,68.4
+Sialkot,Employment,Unemployment,Total,6.3
+Sialkot,Employment,NEET Rate,Total,28.5
+Sialkot,Transport,Rural Road Access,Total,91.38
+Sialkot,Transport,Urban Public Transport,Total,62.44
+Sialkot,Digital,Internet Use,Total,32.42
